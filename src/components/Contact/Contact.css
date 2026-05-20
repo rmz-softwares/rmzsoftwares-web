@@ -1,0 +1,65 @@
+.contact {
+    padding: 8rem 4rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 1.5rem;
+}
+
+.contact-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+.contact-text {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 500px;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+}
+
+.contact-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contact-cta {
+    padding: 0.75rem 2rem;
+    background: var(--blue);
+    color: white;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+    transition: all 0.2s ease;
+}
+
+.contact-cta:hover {
+    background: #6db3ff;
+}
+
+.contact-github {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+}
+
+.contact-github:hover {
+    color: var(--text);
+}

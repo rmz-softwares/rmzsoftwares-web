@@ -1,0 +1,33 @@
+.about {
+    padding: 8rem 4rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 1.5rem;
+}
+
+.about-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.about-title span {
+    color: var(--blue);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
