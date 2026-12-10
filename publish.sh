@@ -6,7 +6,7 @@
 set -e
 cd "$(dirname "$0")"                     # siempre desde la carpeta de la web, se lance desde donde se lance
 
-SERVER="evazomb.com"                     # acceso SSH al VPS (es el mismo servidor que rmzsoftwares.com)
+SERVER="${DEPLOY_SERVER:-evazomb.com}"                     # acceso SSH al VPS (es el mismo servidor que rmzsoftwares.com)
 REMOTE="/var/www/rmzsoftwares"           # carpeta de la web en el VPS (el root de nginx)
 WEB="https://rmzsoftwares.com"
 
