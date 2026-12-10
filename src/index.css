@@ -7,6 +7,7 @@
     --blue: #2f80ed;
     --blue-bright: #4d9fff;
     --blue-glow: rgba(47, 128, 237, 0.15);
+    --blue-disabled: #333333;
     --text: #e6edf3;
     --text-muted: #7d8590;
     --border: rgba(47, 128, 237, 0.2);

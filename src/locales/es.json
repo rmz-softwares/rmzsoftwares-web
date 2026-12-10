@@ -33,7 +33,9 @@
     "label": "Contacto",
     "title": "¿Hablamos?",
     "description": "¿Tienes un proyecto en mente o quieres saber más sobre nuestro trabajo? Escríbenos.",
-    "cta": "Escríbenos"
+    "descriptionComingSoon": "Estamos preparando nuestro canal de contacto directo. Mientras tanto, puedes seguir nuestro trabajo en GitHub.",
+    "cta": "Escríbenos",
+    "ctaComingSoon": "Próximamente"
   },
   "footer": {
     "copyright": "© RMZ Softwares {{year}}"

@@ -33,7 +33,9 @@
     "label": "Contact",
     "title": "Let's talk",
     "description": "Have a project in mind or want to learn more about our work? Get in touch.",
-    "cta": "Get in touch"
+    "descriptionComingSoon": "We're setting up our direct contact channel. In the meantime, you can follow our work on GitHub.",
+    "cta": "Get in touch",
+    "ctaComingSoon": "Coming soon"
   },
   "footer": {
     "copyright": "© RMZ Softwares {{year}}"

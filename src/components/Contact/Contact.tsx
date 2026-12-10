@@ -13,16 +13,16 @@ function Contact() {
                     {t("contact.title")}
                 </h2>
                 <p className={"contact-text"}>
-                    {t("contact.description")}
+                    {t("contact.descriptionComingSoon")}
                 </p>
-                <a className={"contact-links"}>
-                    <a href={"mailto:rubenmz2000@gmail.com"} className={"contact-cta"}>
-                        {t("contact.cta")}
-                    </a>
+                <div className={"contact-links"}>
+                    <button className={"contact-cta disabled"} disabled>
+                        {t("contact.ctaComingSoon")}
+                    </button>
                     <a href={"https://github.com/rubenmz2000"} target={"_blank"} rel={"noreferrer"} className={"contact-github"}>
                         GitHub
                     </a>
-                </a>
+                </div>
             </div>            
         </section>
     )
