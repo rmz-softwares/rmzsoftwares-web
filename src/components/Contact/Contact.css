@@ -44,9 +44,22 @@
     letter-spacing: 0.1em;
     clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
     transition: all 0.2s ease;
+    border: none;
+    text-transform: uppercase;
 }
 
-.contact-cta:hover {
+.contact-cta:disabled {
+    background: var(--blue-disabled);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.contact-cta:disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.contact-cta:not(:disabled):hover {
     background: #6db3ff;
 }
 
