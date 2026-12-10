@@ -1,0 +1,43 @@
+{
+  "navbar": {
+    "about": "Sobre nosotros",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "From code to reality",
+    "contact": "Contacto"
+  },
+  "about": {
+    "label": "Sobre nosotros",
+    "title": "Software hecho <br/><highlight>con criterio</highlight>",
+    "text": "RMZ Softwares es un estudio de desarrollo independiente especializado en soluciones de software a medida. Desde aplicaciones móviles hasta sistemas de gestión industrial, cada proyecto se construye con arquitectura limpia, código mantenible y atención al detalle.",
+    "subtitle": "Un solo desarrollador. Cero intermediarios. Resultados reales."
+  },
+  "projects": {
+    "label": "Proyectos",
+    "title": "Lo que estamos<br/><highlight>construyendo</highlight>",
+    "status": {
+      "development": "En desarrollo",
+      "coming": "Próximamente"
+    },
+    "evazomb": {
+      "description": "Videojuego de estrategia táctica y supervivencia por turnos ambientado en una ciudad devastada por un apocalipsis zombi. Desarrollado conjuntamente por RMZ Softwares y <gilgo>GilGo Studio</gilgo>."
+    },
+    "upcoming": {
+      "title": "Más proyectos",
+      "description": "Nuevas soluciones en camino. El catálogo crece."
+    }
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "¿Hablamos?",
+    "description": "¿Tienes un proyecto en mente o quieres saber más sobre nuestro trabajo? Escríbenos.",
+    "descriptionComingSoon": "Estamos preparando nuestro canal de contacto directo. Mientras tanto, puedes seguir nuestro trabajo en GitHub.",
+    "cta": "Escríbenos",
+    "ctaComingSoon": "Próximamente"
+  },
+  "footer": {
+    "copyright": "© RMZ Softwares {{year}}"
+  }
+}
