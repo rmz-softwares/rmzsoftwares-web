@@ -1,17 +1,23 @@
 import './Contact.css'
+import {useTranslation} from "react-i18next";
 
 function Contact() {
+    const { t } = useTranslation();
     return (
         <section className="contact" id="contact">
             <div className={"contact-container"}>
-                <div className={"contact-label"}>Contacto</div>
-                <h2 className={"contact-title"}>¿Hablamos?</h2>
+                <div className={"contact-label"}>
+                    {t("contact.label")}
+                </div>
+                <h2 className={"contact-title"}>
+                    {t("contact.title")}
+                </h2>
                 <p className={"contact-text"}>
-                    ¿Tienes un proyecto en mente o quieres saber más sobre nuestro trabajo? Escríbenos.
+                    {t("contact.description")}
                 </p>
                 <a className={"contact-links"}>
                     <a href={"mailto:rubenmz2000@gmail.com"} className={"contact-cta"}>
-                        rubenmz2000@gmail.com
+                        {t("contact.cta")}
                     </a>
                     <a href={"https://github.com/rubenmz2000"} target={"_blank"} rel={"noreferrer"} className={"contact-github"}>
                         GitHub

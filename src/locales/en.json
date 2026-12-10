@@ -1,0 +1,41 @@
+{
+  "navbar": {
+    "about": "About us",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "From code to reality",
+    "contact": "Contact"
+  },
+  "about": {
+    "label": "About us",
+    "title": "Software built <br/><highlight>with purpose</highlight>",
+    "text": "RMZ Softwares is an independent development studio specializing in custom software solutions. From mobile applications to industrial management systems, every project is built with clean architecture, maintainable code, and attention to detail.",
+    "subtitle": "One developer. No middlemen. Real results."
+  },
+  "projects": {
+    "label": "Projects",
+    "title": "What we're<br/><highlight>building</highlight>",
+    "status": {
+      "development": "In development",
+      "coming": "Coming soon"
+    },
+    "evazomb": {
+      "description": "A turn-based tactical strategy and survival game set in a city devastated by a zombie apocalypse. Jointly developed by RMZ Softwares and <gilgo>GilGo Studio</gilgo>."
+    },
+    "upcoming": {
+      "title": "More projects",
+      "description": "New solutions are on the way. Our portfolio is growing."
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's talk",
+    "description": "Have a project in mind or want to learn more about our work? Get in touch.",
+    "cta": "Get in touch"
+  },
+  "footer": {
+    "copyright": "© RMZ Softwares {{year}}"
+  }
+}

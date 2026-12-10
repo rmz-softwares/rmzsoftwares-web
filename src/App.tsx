@@ -5,10 +5,12 @@ import About from './components/About/About'
 import Projects from './components/Projects/Projects'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
+// import setLanguage from "./services/LanguageService.ts";
 
+// await setLanguage('es');
 
 function App() {
-
+    
   return (
     <>
       <Navbar />
